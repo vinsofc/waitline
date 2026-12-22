@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.vinsofc.waitline</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Waitline</name>
+  <summary>Calculate file transfer ETA and rated speed</summary>
+  <description>
+    <p>
+      Waitline calculates file transfer ETAs.
+    </p>
+  </description>
+  <developer id="io.github.vinsofc">
+    <name>vinsofc</name>
+  </developer>
+  <url type="homepage">https://github.com/vinsofc/waitline</url>
+  <url type="bugtracker">https://github.com/vinsofc/waitline/issues</url>
+  <launchable type="desktop-id">io.github.vinsofc.waitline.desktop</launchable>
+  <releases>
+    <release version="0.1.0" date="2026-12-23" />
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,12 @@
+[package]
+name = "waitline"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/vinsofc/waitline"
+
+[dependencies]
+adw = { version = "0.9.2", package = "libadwaita", features = ["v1_10"] }
+byte-unit = { version = "5.2.6", features = ["bit"] }
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_8"] }
+humantime = "2.4.0"

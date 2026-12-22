@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Waitline
+Comment=Calculates file transfer ETA
+Exec=waitline
+Icon=io.github.vinsofc.waitline
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupNotify=true
